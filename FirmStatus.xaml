@@ -1,0 +1,22 @@
+﻿<Window x:Class="BC.FirmStatus"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:col="clr-namespace:System.Collections;assembly=mscorlib"
+        xmlns:local="clr-namespace:BC"
+        mc:Ignorable="d"
+        Title="FirmStatus" Height="450" Width="800">
+    <Grid>
+        <DataGrid AutoGenerateColumns="False" ItemsSource="{DynamicResource ResourceKey=status}">
+            <DataGrid.Items>
+                <local:FirmStatusClass MainResources="300000" YourCapital="300000"/>
+            </DataGrid.Items>
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Основные средства" Binding="{Binding Path=MainResources}"/>
+                <DataGridTextColumn Header="Собственный капитал" Binding="{Binding Path=YourCapital}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Window>

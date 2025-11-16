@@ -1,0 +1,40 @@
+﻿<Window x:Class="BC.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BC"
+        mc:Ignorable="d"
+        Title="Бизнес-игра" Background="AliceBlue" Height="600" Width="1000">
+    <Grid>
+        <Menu Name="BuyingThings" VerticalAlignment="Top">
+            <MenuItem Header="Решения" Width="63" Height="23">
+                <!--#region Производство и реализация -->
+                <MenuItem Header="Производство и реализация">
+                    <MenuItem Name="BuyingMachiens" Header="Покупка оборудования">
+                        <MenuItem.Icon>
+                            <Image Source="C:\Users\roman\source\repos\БК\Screenshot_1.jpg"></Image>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Name="BuyingMachines" Header="Покупка сырья" ></MenuItem>
+                    <MenuItem Header="Производство продукции"></MenuItem>
+                    <MenuItem Header="Оплата труда"></MenuItem>
+                    <MenuItem Header="Контроль Качества"></MenuItem>
+                    <MenuItem Header="Продажа продукции"></MenuItem>
+                    <MenuItem Header="Списание оборудования"></MenuItem>
+                    <MenuItem Header="Списание сырья"></MenuItem>
+                </MenuItem>
+                <!--#endregion-->
+            </MenuItem>
+            <MenuItem Header="Отчеты">
+                <MenuItem Header="Сводный Отчет" Name="FirmOverallStatus" Click="FirmStatus_Click" ></MenuItem>
+            </MenuItem>
+            <MenuItem Header="Переход">
+                <MenuItem Header="Переход к следующему месяцу"/>
+            </MenuItem>
+            <MenuItem Header="?">
+                <MenuItem Header="О программе" Name="AboutProgramm" Click="AboutProgramm_Click" ></MenuItem>
+            </MenuItem>
+        </Menu>
+    </Grid>
+</Window>
